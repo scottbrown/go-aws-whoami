@@ -7,7 +7,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/config v1.33.23
 	github.com/aws/aws-sdk-go-v2/service/iam v1.68.2
 	github.com/aws/aws-sdk-go-v2/service/sts v1.53.2
-	github.com/aws/smithy-go v1.28.11
+	github.com/aws/smithy-go v1.28.13
 	github.com/spf13/cobra v1.10.2
 )
 
