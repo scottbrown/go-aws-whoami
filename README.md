@@ -86,7 +86,7 @@ On macOS, binaries downloaded with a browser are quarantined by Gatekeeper; clea
 it with `xattr -d com.apple.quarantine aws-whoami`. (`curl` downloads are not
 quarantined.)
 
-Or, with Go 1.27 or later:
+Or, with Go 1.27.5 or later:
 
 ```bash
 go install github.com/scottbrown/go-aws-whoami/cmd/aws-whoami@latest
@@ -580,7 +580,7 @@ The output format, JSON keys and environment variable behave the same as
 
 ## Development
 
-Requires Go 1.27+ and [Task](https://taskfile.dev).
+Requires Go 1.27.5+ and [Task](https://taskfile.dev).
 
 ```
 .

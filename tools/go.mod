@@ -1,6 +1,6 @@
 module github.com/scottbrown/go-aws-whoami/tools
 
-go 1.27.4
+go 1.27.5
 
 tool github.com/CycloneDX/cyclonedx-gomod/cmd/cyclonedx-gomod
 
